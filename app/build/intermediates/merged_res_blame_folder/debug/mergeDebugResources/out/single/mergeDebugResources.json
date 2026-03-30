@@ -1,0 +1,82 @@
+[
+    {
+        "merged": "/home/shadow/.gradle/daemon/8.13/com.sleeptracker.app-debug-32:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "/home/shadow/.gradle/daemon/8.13/com.sleeptracker.app-main-34:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "/home/shadow/.gradle/daemon/8.13/com.sleeptracker.app-debug-32:/menu_main_menu.xml.flat",
+        "source": "/home/shadow/.gradle/daemon/8.13/com.sleeptracker.app-main-34:/menu/main_menu.xml"
+    },
+    {
+        "merged": "com.sleeptracker.app-debug-32:/layout_activity_main.xml.flat",
+        "source": "com.sleeptracker.app-main-34:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/home/shadow/.gradle/daemon/8.13/com.sleeptracker.app-debug-32:/drawable_bg_progress_bar.xml.flat",
+        "source": "/home/shadow/.gradle/daemon/8.13/com.sleeptracker.app-main-34:/drawable/bg_progress_bar.xml"
+    },
+    {
+        "merged": "/home/shadow/.gradle/daemon/8.13/com.sleeptracker.app-debug-32:/mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "/home/shadow/.gradle/daemon/8.13/com.sleeptracker.app-main-34:/mipmap-hdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "/home/shadow/.gradle/daemon/8.13/com.sleeptracker.app-debug-32:/layout_item_sleep_record.xml.flat",
+        "source": "/home/shadow/.gradle/daemon/8.13/com.sleeptracker.app-main-34:/layout/item_sleep_record.xml"
+    },
+    {
+        "merged": "/home/shadow/.gradle/daemon/8.13/com.sleeptracker.app-debug-32:/layout_activity_sleep_history.xml.flat",
+        "source": "/home/shadow/.gradle/daemon/8.13/com.sleeptracker.app-main-34:/layout/activity_sleep_history.xml"
+    },
+    {
+        "merged": "/home/shadow/.gradle/daemon/8.13/com.sleeptracker.app-debug-32:/mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "/home/shadow/.gradle/daemon/8.13/com.sleeptracker.app-main-34:/mipmap-xhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "/home/shadow/.gradle/daemon/8.13/com.sleeptracker.app-debug-32:/mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "/home/shadow/.gradle/daemon/8.13/com.sleeptracker.app-main-34:/mipmap-xxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "/home/shadow/.gradle/daemon/8.13/com.sleeptracker.app-debug-32:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "/home/shadow/.gradle/daemon/8.13/com.sleeptracker.app-main-34:/mipmap-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "/home/shadow/.gradle/daemon/8.13/com.sleeptracker.app-debug-32:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "/home/shadow/.gradle/daemon/8.13/com.sleeptracker.app-main-34:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "/home/shadow/.gradle/daemon/8.13/com.sleeptracker.app-debug-32:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "/home/shadow/.gradle/daemon/8.13/com.sleeptracker.app-main-34:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "/home/shadow/.gradle/daemon/8.13/com.sleeptracker.app-debug-32:/layout_activity_main.xml.flat",
+        "source": "/home/shadow/.gradle/daemon/8.13/com.sleeptracker.app-main-34:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/home/shadow/.gradle/daemon/8.13/com.sleeptracker.app-debug-32:/drawable_stage_bg.xml.flat",
+        "source": "/home/shadow/.gradle/daemon/8.13/com.sleeptracker.app-main-34:/drawable/stage_bg.xml"
+    },
+    {
+        "merged": "/home/shadow/.gradle/daemon/8.13/com.sleeptracker.app-debug-32:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "/home/shadow/.gradle/daemon/8.13/com.sleeptracker.app-main-34:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "/home/shadow/.gradle/daemon/8.13/com.sleeptracker.app-debug-32:/mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "/home/shadow/.gradle/daemon/8.13/com.sleeptracker.app-main-34:/mipmap-mdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "/home/shadow/.gradle/daemon/8.13/com.sleeptracker.app-debug-32:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "/home/shadow/.gradle/daemon/8.13/com.sleeptracker.app-main-34:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "/home/shadow/.gradle/daemon/8.13/com.sleeptracker.app-debug-32:/drawable_progress_bar_drawable.xml.flat",
+        "source": "/home/shadow/.gradle/daemon/8.13/com.sleeptracker.app-main-34:/drawable/progress_bar_drawable.xml"
+    },
+    {
+        "merged": "/home/shadow/.gradle/daemon/8.13/com.sleeptracker.app-debug-32:/layout_activity_settings.xml.flat",
+        "source": "/home/shadow/.gradle/daemon/8.13/com.sleeptracker.app-main-34:/layout/activity_settings.xml"
+    },
+    {
+        "merged": "/home/shadow/.gradle/daemon/8.13/com.sleeptracker.app-debug-32:/mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "/home/shadow/.gradle/daemon/8.13/com.sleeptracker.app-main-34:/mipmap-xxxhdpi/ic_launcher_round.png"
+    }
+]

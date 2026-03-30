@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/bg_primary">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="16dp">
+        <!-- Bedtime Goal -->
+        <androidx.cardview.widget.CardView android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:layout_marginBottom="16dp"
+            app:cardBackgroundColor="@color/bg_card" app:cardCornerRadius="16dp" app:cardElevation="4dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:padding="20dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Bedtime Goal" android:textColor="@color/text_secondary" android:textSize="13sp" android:paddingBottom="4dp" />
+                <TextView android:id="@+id/tvBedtimeLabel" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Bedtime: 22:00" android:textColor="@color/accent_blue" android:textSize="18sp" android:textStyle="bold" android:paddingBottom="12dp" />
+                <TimePicker android:id="@+id/timePicker" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" />
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+        <!-- Duration Goal -->
+        <androidx.cardview.widget.CardView android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:layout_marginBottom="16dp"
+            app:cardBackgroundColor="@color/bg_card" app:cardCornerRadius="16dp" app:cardElevation="4dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:padding="20dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Target Sleep Duration" android:textColor="@color/text_secondary" android:textSize="13sp" android:paddingBottom="4dp" />
+                <TextView android:id="@+id/tvDurationLabel" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Sleep Goal: 8h" android:textColor="@color/accent_blue" android:textSize="18sp" android:textStyle="bold" android:paddingBottom="16dp" />
+                <SeekBar android:id="@+id/seekBarDuration" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:max="16" android:progress="8" android:progressTint="@color/accent_blue" android:thumbTint="@color/accent_blue" />
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:paddingTop="4dp">
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                        android:text="4h" android:textColor="@color/text_secondary" android:textSize="12sp" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="12h" android:textColor="@color/text_secondary" android:textSize="12sp" />
+                </LinearLayout>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+        <Button android:id="@+id/btnSaveSettings" android:layout_width="match_parent" android:layout_height="56dp"
+            android:layout_marginBottom="12dp" android:text="Save Settings" android:textColor="@android:color/white"
+            android:backgroundTint="@color/btn_start" android:textSize="16sp" android:textStyle="bold" />
+        <Button android:id="@+id/btnClearHistory" android:layout_width="match_parent" android:layout_height="48dp"
+            android:layout_marginBottom="24dp" android:text="Clear Sleep History" android:textColor="@color/btn_stop"
+            android:backgroundTint="@color/bg_card" android:textSize="14sp" />
+    </LinearLayout>
+</ScrollView>
